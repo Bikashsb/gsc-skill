@@ -1,0 +1,10 @@
+{
+  "name": "gsc-skill",
+  "version": "0.1.0",
+  "description": "Google Search Console skill for Claude Code, Codex and other AI agents",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}

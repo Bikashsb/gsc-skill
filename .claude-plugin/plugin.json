@@ -1,0 +1,7 @@
+{
+  "name": "gsc",
+  "version": "0.1.0",
+  "description": "Pull, store, compare and analyze Google Search Console data and build SEO fix plans",
+  "author": { "name": "gsc-skill" },
+  "license": "MIT"
+}

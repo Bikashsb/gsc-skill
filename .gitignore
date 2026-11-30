@@ -1,0 +1,8 @@
+gsc-data/
+client_secret*.json
+# Google forbids committing OAuth client credentials to public repositories.
+app-client.json
+client.json
+token.json
+node_modules/
+.DS_Store

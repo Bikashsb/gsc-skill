@@ -1,0 +1,12 @@
+{
+  "name": "gsc-tool",
+  "description": "Google Search Console skill",
+  "owner": { "name": "gsc-skill" },
+  "plugins": [
+    {
+      "name": "gsc",
+      "source": "./",
+      "description": "Pull, store, compare and analyze Google Search Console data and build SEO fix plans"
+    }
+  ]
+}
